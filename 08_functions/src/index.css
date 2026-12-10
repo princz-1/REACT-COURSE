@@ -1,0 +1,40 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body{
+  height: 100%;
+  width: 100%;
+}
+
+input{
+  margin: 10px;
+  padding: 10px 20px;
+}
+
+.box{
+  width: 200px;
+  height: 200px;
+  background-color: RED;
+}
+
+.page1{
+  height: 400px;
+  width: 100%;
+  background-color: yellow;
+}
+
+.page2{
+  height: 400px;
+  width: 100%;
+  background-color: green;
+}
+
+.page3{
+  height: 400px;
+  width: 100%;
+  background-color: red;
+}
