@@ -1,7 +1,7 @@
 import { useState } from "react"
 
 const App = () => {
-const [num, setNum] = useState({name:"Prince", age:21})
+const [num, setNum] = useState({name:"Prince", age:21});
 
 const btnClick = ()=>{
   const newNum = {...num}
@@ -9,7 +9,8 @@ const btnClick = ()=>{
   newNum.age = 20
   setNum(newNum)
 }
-  return (
+
+  return ( 
     <div>
       <h1>{num.name}, {num.age} </h1>
       <button onClick={btnClick}>CLick Me</button>
